@@ -82,11 +82,11 @@ assert_file_not_contains "$PROJECT_ROOT/build.sh" \
 assert_file_not_contains "$PROJECT_ROOT/build.sh" \
   "SMOLFILE=\"\${SMOLFILE:-"
 assert_file_contains "$PROJECT_ROOT/Smolfile" \
-  'omp_version=v19.4.0'
+  'omp_version=v19.4.1'
 assert_file_contains "$PROJECT_ROOT/Smolfile" \
-  'omp_sha256=3a4a9be722fcec4831627c53afa1fc69ab18cbe8f3a98b1f3a8b5122425ddec4'
+  'omp_sha256=6bedfa2586156e7afdea5885c994b4f46e9b60369cb044c67d7bdca8e36af320'
 assert_file_contains "$PROJECT_ROOT/Smolfile" \
-  'omp_sha256=2f1c455f5c29d349608971fbb0f2b188e94868924fd447ef5107ac43209463f5'
+  'omp_sha256=475506912c5973958ceafb8ccfb1a52ef0208a46eb37daf74b726d7faad0a9cc'
 assert_file_contains "$PROJECT_ROOT/Smolfile" \
   $'jj_version=v0.47.1\n'
 assert_file_contains "$PROJECT_ROOT/Smolfile" \
