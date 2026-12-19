@@ -51,15 +51,15 @@ trap - EXIT
 rm -rf /var/lib/apt/lists/*
 ' ''',
   '''bash -ceu '
-omp_version=v19.8.2
+omp_version=v19.8.4
 case "$(dpkg --print-architecture)" in
 arm64)
   omp_binary=omp-linux-arm64
-  omp_sha256=72fb23721a093fe9c80c99f75348f9e1360866f940bc12b8286a6671dfdd1422
+  omp_sha256=11d822b7dbb90ccd947cd400f9349cbd6bddf622cf1f8f0471cbc07e9744306e
   ;;
 amd64)
   omp_binary=omp-linux-x64
-  omp_sha256=785fbbe9463831d1e5848def84c1f14d5170698347b7f0bb68900c063fcb3c19
+  omp_sha256=b98d5e0703efd79d47f9fd6ee1249177a2461470297d1c7826a8dbbc0e24161a
   ;;
 *)
   printf "unsupported architecture for omp: %s\n" "$(dpkg --print-architecture)" >&2
